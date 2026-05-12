@@ -1,0 +1,1 @@
+ALTER TABLE migrations MODIFY migration VARCHAR(255);
